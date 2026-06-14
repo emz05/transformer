@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug main.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--task", "generate",
+                "--run_name", "cpu-fast", 
+                "--data_split", "simple",
+                "--n_layer", "1",
+                "--n_head", "1",
+                "--n_embd", "8",
+                "--batch_size", "8"
+            ]
+        }
+    ]
+}

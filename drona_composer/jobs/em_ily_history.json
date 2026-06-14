@@ -1,0 +1,105 @@
+[
+  {
+    "job_id": "56513301277",
+    "name": "train",
+    "location": "/scratch/user/em_ily/drona_composer/runs/train",
+    "runtime": "Generic",
+    "env_dir": "/scratch/user/em_ily/drona_composer/environments",
+    "timestamp": "2025-11-19T23:20:38.419716",
+    "uploaded_files": [],
+    "generated_files": {
+      "bash_script": "/scratch/user/em_ily/drona_composer/runs/train/train.job",
+      "driver_script": "/scratch/user/em_ily/drona_composer/runs/train/run.sh"
+    },
+    "script": "#!/bin/bash\r\n#SBATCH --job-name=train\r\n#SBATCH --time=4:0:00 --mem=16G\r\n#SBATCH --ntasks=1 --nodes=1 --cpus-per-task=1\r\n#SBATCH --output=out.%j --error=error.%j\r\n#SBATCH --partition=gpu --gres=gpu:t4:1\r\n#SBATCH   --account=142679144606\r\n\r\nmodule purge\r\nmodule load WebProxy CUDA/11.7.0\r\n\r\ncd /scratch/user/em_ily/421HW-5/code\r\n\r\nsource /scratch/user/em_ily/421HW-5/code/GPT/bin/activate\r\n\r\n# ADD YOUR COMMANDS BELOW\r\n\r\npython main.py --task train\r\n",
+    "driver": "#!/bin/bash\r\nsource /etc/profile\r\n\r\ncd /scratch/user/em_ily/drona_composer/runs/train\r\n \r\n/sw/local/bin/sbatch train.job \r\n",
+    "additional_files": {},
+    "form_data": {
+      "name": "train",
+      "location": "/scratch/user/em_ily/drona_composer/runs/train",
+      "runtime": {
+        "value": "Generic",
+        "label": "Generic"
+      },
+      "fileUploader": [],
+      "toolchain": "modules",
+      "module_list": "CUDA/11.7.0",
+      "tasks": "1",
+      "gpu": {
+        "value": "t4",
+        "label": "T4"
+      },
+      "numgpu": "1",
+      "memory_number": "16",
+      "memory_unit": "G",
+      "memory": "16G",
+      "days": "",
+      "hours": "4",
+      "minutes": "",
+      "walltime": "4:0",
+      "walltime_days": "0",
+      "walltime_hours": "4",
+      "walltime_minutes": "0",
+      "account": {
+        "value": "142679144606",
+        "label": "142679144606  ( 19996.84 )"
+      },
+      "extra_slurm": "",
+      "run_command": "#!/bin/bash\r\n#SBATCH --job-name=train\r\n#SBATCH --time=4:0:00 --mem=16G\r\n#SBATCH --ntasks=1 --nodes=1 --cpus-per-task=1\r\n#SBATCH --output=out.%j --error=error.%j\r\n#SBATCH --partition=gpu --gres=gpu:t4:1\r\n#SBATCH   --account=142679144606\r\n\r\nmodule purge\r\nmodule load WebProxy CUDA/11.7.0\r\n\r\ncd /scratch/user/em_ily/421HW-5/code\r\n\r\nsource /scratch/user/em_ily/421HW-5/code/GPT/bin/activate\r\n\r\n# ADD YOUR COMMANDS BELOW\r\n\r\npython main.py --task train\r\n",
+      "driver": "#!/bin/bash\r\nsource /etc/profile\r\n\r\ncd /scratch/user/em_ily/drona_composer/runs/train\r\n \r\n/sw/local/bin/sbatch train.job \r\n",
+      "additional_files": "{}",
+      "env_dir": "/scratch/user/em_ily/drona_composer/environments"
+    }
+  },
+  {
+    "job_id": "13154234562",
+    "name": "test-2-2-16",
+    "location": "/scratch/user/em_ily/drona_composer/runs/test-2-2-16",
+    "runtime": "Generic",
+    "env_dir": "/scratch/user/em_ily/drona_composer/environments",
+    "timestamp": "2025-11-20T15:17:18.009750",
+    "uploaded_files": [],
+    "generated_files": {
+      "bash_script": "/scratch/user/em_ily/drona_composer/runs/test-2-2-16/test_2_2_16.job",
+      "driver_script": "/scratch/user/em_ily/drona_composer/runs/test-2-2-16/run.sh"
+    },
+    "script": "#!/bin/bash\r\n#SBATCH --job-name=test\r\n#SBATCH --time=0:15:00 --mem=16G\r\n#SBATCH --ntasks=1 --nodes=1 --cpus-per-task=1\r\n#SBATCH --output=test-2-2-16.%j --error=test-2-2-16.%j\r\n#SBATCH --partition=gpu --gres=gpu:a10:1\r\n#SBATCH   --account=142679144606\r\n\r\nmodule purge\r\nmodule load GCC/10.3.0 OpenMPI/4.1.1 \r\nmodule load PyTorch/1.12.1-CUDA-11.3.1\r\n\r\n\r\ncd /scratch/user/em_ily/421-HW5/code\r\n\r\nexport PYTHONUSERBASE=/scratch/user/em_ily/python_packages\r\nexport PATH=$PYTHONUSERBASE/bin:$PATH\r\nexport PYTHONPATH=$PYTHONUSERBASE/lib/python3.9/site-packages:$PYTHONPATH\r\n\r\n\r\n# ADD YOUR COMMANDS BELOW\r\n\r\npython3 main.py --task generate\r\n",
+    "driver": "#!/bin/bash\r\nsource /etc/profile\r\n\r\ncd /scratch/user/em_ily/drona_composer/runs/test-2-2-16\r\n \r\n/sw/local/bin/sbatch test_2_2_16.job \r\n",
+    "additional_files": {},
+    "form_data": {
+      "name": "test-2-2-16",
+      "location": "/scratch/user/em_ily/drona_composer/runs/test-2-2-16",
+      "runtime": {
+        "value": "Generic",
+        "label": "Generic"
+      },
+      "fileUploader": [],
+      "toolchain": "modules",
+      "module_list": "",
+      "tasks": "1",
+      "gpu": {
+        "value": "",
+        "label": ""
+      },
+      "memory_number": "",
+      "memory_unit": "G",
+      "memory": "",
+      "days": "",
+      "hours": "",
+      "minutes": "",
+      "walltime": "",
+      "walltime_days": "0",
+      "walltime_hours": "0",
+      "walltime_minutes": "0",
+      "account": {
+        "value": "",
+        "label": ""
+      },
+      "extra_slurm": "",
+      "run_command": "#!/bin/bash\r\n#SBATCH --job-name=test\r\n#SBATCH --time=0:15:00 --mem=16G\r\n#SBATCH --ntasks=1 --nodes=1 --cpus-per-task=1\r\n#SBATCH --output=test-2-2-16.%j --error=test-2-2-16.%j\r\n#SBATCH --partition=gpu --gres=gpu:a10:1\r\n#SBATCH   --account=142679144606\r\n\r\nmodule purge\r\nmodule load GCC/10.3.0 OpenMPI/4.1.1 \r\nmodule load PyTorch/1.12.1-CUDA-11.3.1\r\n\r\n\r\ncd /scratch/user/em_ily/421-HW5/code\r\n\r\nexport PYTHONUSERBASE=/scratch/user/em_ily/python_packages\r\nexport PATH=$PYTHONUSERBASE/bin:$PATH\r\nexport PYTHONPATH=$PYTHONUSERBASE/lib/python3.9/site-packages:$PYTHONPATH\r\n\r\n\r\n# ADD YOUR COMMANDS BELOW\r\n\r\npython3 main.py --task generate\r\n",
+      "driver": "#!/bin/bash\r\nsource /etc/profile\r\n\r\ncd /scratch/user/em_ily/drona_composer/runs/test-2-2-16\r\n \r\n/sw/local/bin/sbatch test_2_2_16.job \r\n",
+      "additional_files": "{}",
+      "env_dir": "/scratch/user/em_ily/drona_composer/environments"
+    }
+  }
+]

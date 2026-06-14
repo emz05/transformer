@@ -1,0 +1,216 @@
+The file './tokenizer/simple_vocab.json' exists. Loading tokenizer.
+{'<pad>': 0, '<s>': 1, '</s>': 2, '<unk>': 3, 'I_TURN_RIGHT': 4, 'I_JUMP': 5, 'I_WALK': 6, 'I_TURN_LEFT': 7, 'I_RUN': 8, 'I_LOOK': 9, 'jump': 10, 'opposite': 11, 'right': 12, 'twice': 13, 'and': 14, 'turn': 15, 'thrice': 16, 'run': 17, 'left': 18, 'after': 19, 'walk': 20, 'around': 21, 'look': 22}
+train dataset size: 15055
+val dataset size: 1673
+loading model
+total params: 1625088
+test loss: %f 0.2855587025296013
+epoch_valid_loss: 0.2855587025296013, epoch_train_loss: 0.6433906862057445, epoch: 1
+Saving at epoch 1: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.3274350166320801 train_step: 500, learning_rate: 0.0003997489407867487
+test loss: %f 0.2069561505373919
+epoch_valid_loss: 0.2069561505373919, epoch_train_loss: 0.3229770780622073, epoch: 2
+Saving at epoch 2: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.24849526584148407 train_step: 1000, learning_rate: 0.0003988910329278014
+test loss: %f 0.13805658777929702
+epoch_valid_loss: 0.13805658777929702, epoch_train_loss: 0.2532220549264531, epoch: 3
+Saving at epoch 3: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.20680905878543854 train_step: 1500, learning_rate: 0.00039742625820294794
+test loss: %f 0.1165914662041754
+epoch_valid_loss: 0.1165914662041754, epoch_train_loss: 0.19535563273984155, epoch: 4
+Saving at epoch 4: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.17573650181293488 train_step: 2000, learning_rate: 0.00039535908601049877
+test loss: %f 0.10466527376534804
+epoch_valid_loss: 0.10466527376534804, epoch_train_loss: 0.17001676872657362, epoch: 5
+Saving at epoch 5: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.14184525609016418 train_step: 2500, learning_rate: 0.0003926958238158596
+test loss: %f 0.07559460176611846
+epoch_valid_loss: 0.07559460176611846, epoch_train_loss: 0.14828626711846918, epoch: 6
+Saving at epoch 6: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.12661267817020416 train_step: 3000, learning_rate: 0.00038944459790585885
+test loss: %f 0.06934418395723936
+epoch_valid_loss: 0.06934418395723936, epoch_train_loss: 0.13108723336977057, epoch: 7
+Saving at epoch 7: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.12474674731492996 train_step: 3500, learning_rate: 0.00038561532859338987
+test loss: %f 0.06502107499202467
+epoch_valid_loss: 0.06502107499202467, epoch_train_loss: 0.11584686380346362, epoch: 8
+Saving at epoch 8: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.14076024293899536 train_step: 4000, learning_rate: 0.00038121969994802686
+test loss: %f 0.054265557349009334
+epoch_valid_loss: 0.054265557349009334, epoch_train_loss: 0.10560504365277391, epoch: 9
+Saving at epoch 9: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.08110097795724869 train_step: 4500, learning_rate: 0.00037627112671667753
+test loss: %f 0.04339429001622605
+epoch_valid_loss: 0.04339429001622605, epoch_train_loss: 0.09375620790759216, epoch: 10
+Saving at epoch 10: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.08424198627471924 train_step: 5000, learning_rate: 0.0003707847005411132
+test loss: %f 0.04659745132304587
+epoch_valid_loss: 0.04659745132304587, epoch_train_loss: 0.08456482148221091, epoch: 11
+step_train_loss: 0.08478008210659027 train_step: 5500, learning_rate: 0.0003647771665180489
+test loss: %f 0.03349856420789125
+epoch_valid_loss: 0.03349856420789125, epoch_train_loss: 0.0752170190784582, epoch: 12
+Saving at epoch 12: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.0730225220322609 train_step: 6000, learning_rate: 0.0003582668618277934
+test loss: %f 0.02910198151784123
+epoch_valid_loss: 0.02910198151784123, epoch_train_loss: 0.07162441713873874, epoch: 13
+Saving at epoch 13: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.06408558040857315 train_step: 6500, learning_rate: 0.00035127364537228863
+test loss: %f 0.027027116403124243
+epoch_valid_loss: 0.027027116403124243, epoch_train_loss: 0.06346054596632655, epoch: 14
+Saving at epoch 14: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.03820255771279335 train_step: 7000, learning_rate: 0.00034381884763814557
+test loss: %f 0.024412714296354436
+epoch_valid_loss: 0.024412714296354436, epoch_train_loss: 0.05815627608614363, epoch: 15
+Saving at epoch 15: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.03135981783270836 train_step: 7500, learning_rate: 0.00033592522177779913
+test loss: %f 0.02065100751044053
+epoch_valid_loss: 0.02065100751044053, epoch_train_loss: 0.05351428577237448, epoch: 16
+Saving at epoch 16: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.035663262009620667 train_step: 8000, learning_rate: 0.0003276168616470794
+test loss: %f 0.014391088638595253
+epoch_valid_loss: 0.014391088638595253, epoch_train_loss: 0.04928363460628217, epoch: 17
+Saving at epoch 17: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+test loss: %f 0.015135527597213129
+epoch_valid_loss: 0.015135527597213129, epoch_train_loss: 0.044945325546219723, epoch: 18
+step_train_loss: 0.03680332005023956 train_step: 8500, learning_rate: 0.00031892856370618823
+test loss: %f 0.010708357466665923
+epoch_valid_loss: 0.010708357466665923, epoch_train_loss: 0.0426382748884665, epoch: 19
+Saving at epoch 19: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.050016991794109344 train_step: 9000, learning_rate: 0.00030986831410617134
+test loss: %f 0.012603328264546845
+epoch_valid_loss: 0.012603328264546845, epoch_train_loss: 0.039601005261839066, epoch: 20
+step_train_loss: 0.022181902080774307 train_step: 9500, learning_rate: 0.0003004728463160256
+test loss: %f 0.011572716147023833
+epoch_valid_loss: 0.011572716147023833, epoch_train_loss: 0.037124979473856096, epoch: 21
+step_train_loss: 0.02172398380935192 train_step: 10000, learning_rate: 0.00029077081075159177
+test loss: %f 0.00876626499076286
+epoch_valid_loss: 0.00876626499076286, epoch_train_loss: 0.03417084762439005, epoch: 22
+Saving at epoch 22: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.022990120574831963 train_step: 10500, learning_rate: 0.00028079179083144917
+test loss: %f 0.009716532210696419
+epoch_valid_loss: 0.009716532210696419, epoch_train_loss: 0.03209676678369569, epoch: 23
+step_train_loss: 0.025229837745428085 train_step: 11000, learning_rate: 0.00027056627435953035
+test loss: %f 0.0066884101416810225
+epoch_valid_loss: 0.0066884101416810225, epoch_train_loss: 0.02959791857713632, epoch: 24
+Saving at epoch 24: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.02051621489226818 train_step: 11500, learning_rate: 0.00026012544254159104
+test loss: %f 0.007243103217026043
+epoch_valid_loss: 0.007243103217026043, epoch_train_loss: 0.026821706001103052, epoch: 25
+step_train_loss: 0.025910470634698868 train_step: 12000, learning_rate: 0.00024950115296592005
+test loss: %f 0.0076962658127260235
+epoch_valid_loss: 0.0076962658127260235, epoch_train_loss: 0.025724429234806962, epoch: 26
+step_train_loss: 0.030610298737883568 train_step: 12500, learning_rate: 0.00023872582299629312
+test loss: %f 0.005228687291920958
+epoch_valid_loss: 0.005228687291920958, epoch_train_loss: 0.024886875381226595, epoch: 27
+Saving at epoch 27: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.007695043925195932 train_step: 13000, learning_rate: 0.0002278323092971486
+test loss: %f 0.004107159797985212
+epoch_valid_loss: 0.004107159797985212, epoch_train_loss: 0.022279369747641865, epoch: 28
+Saving at epoch 28: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.02233479917049408 train_step: 13500, learning_rate: 0.00021685389362485693
+test loss: %f 0.002890033688053559
+epoch_valid_loss: 0.002890033688053559, epoch_train_loss: 0.020910627688647043, epoch: 29
+Saving at epoch 29: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.023463383316993713 train_step: 14000, learning_rate: 0.00020582405250931256
+test loss: %f 0.0040822322123446764
+epoch_valid_loss: 0.0040822322123446764, epoch_train_loss: 0.01941449917910221, epoch: 30
+step_train_loss: 0.016538476571440697 train_step: 14500, learning_rate: 0.0001947764189876604
+test loss: %f 0.0026734172015666154
+epoch_valid_loss: 0.0026734172015666154, epoch_train_loss: 0.01742021172681147, epoch: 31
+Saving at epoch 31: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.025936508551239967 train_step: 15000, learning_rate: 0.00018374474568164296
+test loss: %f 0.0014525483065023403
+epoch_valid_loss: 0.0014525483065023403, epoch_train_loss: 0.016614723688875368, epoch: 32
+Saving at epoch 32: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.0207959171384573 train_step: 15500, learning_rate: 0.00017276267122068255
+test loss: %f 0.002683729833631144
+epoch_valid_loss: 0.002683729833631144, epoch_train_loss: 0.01500925886239105, epoch: 33
+step_train_loss: 0.005601102486252785 train_step: 16000, learning_rate: 0.000161863704659693
+test loss: %f 0.001032048154744223
+epoch_valid_loss: 0.001032048154744223, epoch_train_loss: 0.014633752515385295, epoch: 34
+Saving at epoch 34: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+test loss: %f 0.001268742279312134
+epoch_valid_loss: 0.001268742279312134, epoch_train_loss: 0.013751070811749375, epoch: 35
+step_train_loss: 0.022252429276704788 train_step: 16500, learning_rate: 0.0001510924808426786
+test loss: %f 0.0014415870379175517
+epoch_valid_loss: 0.0014415870379175517, epoch_train_loss: 0.012773335382397704, epoch: 36
+step_train_loss: 0.01913522183895111 train_step: 17000, learning_rate: 0.00014045898638681664
+test loss: %f 0.0016365829268459424
+epoch_valid_loss: 0.0016365829268459424, epoch_train_loss: 0.011934681080856149, epoch: 37
+step_train_loss: 0.001881787902675569 train_step: 17500, learning_rate: 0.00013000710454508208
+test loss: %f 0.0026726009201188134
+epoch_valid_loss: 0.0026726009201188134, epoch_train_loss: 0.011082588842795121, epoch: 38
+step_train_loss: 0.003952968865633011 train_step: 18000, learning_rate: 0.00011976883009889161
+test loss: %f 0.001067783625330776
+epoch_valid_loss: 0.001067783625330776, epoch_train_loss: 0.009876895641239218, epoch: 39
+step_train_loss: 0.005019302945584059 train_step: 18500, learning_rate: 0.00010977536101143186
+test loss: %f 0.0011443089676487154
+epoch_valid_loss: 0.0011443089676487154, epoch_train_loss: 0.009317569644795928, epoch: 40
+step_train_loss: 0.002804074203595519 train_step: 19000, learning_rate: 0.00010005718985545179
+test loss: %f 0.0010905199845371997
+epoch_valid_loss: 0.0010905199845371997, epoch_train_loss: 0.008527731148522613, epoch: 41
+step_train_loss: 0.004399473778903484 train_step: 19500, learning_rate: 9.064396920088103e-05
+test loss: %f 0.0008420847524284223
+epoch_valid_loss: 0.0008420847524284223, epoch_train_loss: 0.008491345959435752, epoch: 42
+Saving at epoch 42: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.0007898799376562238 train_step: 20000, learning_rate: 8.156442113742624e-05
+test loss: %f 0.0005436953405186837
+epoch_valid_loss: 0.0005436953405186837, epoch_train_loss: 0.007025019606862577, epoch: 43
+Saving at epoch 43: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.01275953371077776 train_step: 20500, learning_rate: 7.284624963629354e-05
+test loss: %f 0.00041603877740134575
+epoch_valid_loss: 0.00041603877740134575, epoch_train_loss: 0.00722926245334226, epoch: 44
+Saving at epoch 44: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.007117618340998888 train_step: 21000, learning_rate: 6.451602398585763e-05
+test loss: %f 0.00019008354941451097
+epoch_valid_loss: 0.00019008354941451097, epoch_train_loss: 0.006287529898950516, epoch: 45
+Saving at epoch 45: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.020179294049739838 train_step: 21500, learning_rate: 5.659922743246404e-05
+test loss: %f 0.00046994944436589304
+epoch_valid_loss: 0.00046994944436589304, epoch_train_loss: 0.005328078332642338, epoch: 46
+step_train_loss: 0.01131829246878624 train_step: 22000, learning_rate: 4.911998248917342e-05
+test loss: %f 0.00011871752382642128
+epoch_valid_loss: 0.00011871752382642128, epoch_train_loss: 0.005514058976341731, epoch: 47
+Saving at epoch 47: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.001807376160286367 train_step: 22500, learning_rate: 4.210111020226544e-05
+test loss: %f 0.00011465660256088188
+epoch_valid_loss: 0.00011465660256088188, epoch_train_loss: 0.0049027734502026365, epoch: 48
+Saving at epoch 48: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.0014449068112298846 train_step: 23000, learning_rate: 4e-05
+test loss: %f 0.0004140104688046432
+epoch_valid_loss: 0.0004140104688046432, epoch_train_loss: 0.004898168330162125, epoch: 49
+step_train_loss: 0.0055211265571415424 train_step: 23500, learning_rate: 4e-05
+test loss: %f 0.0004009859721232063
+epoch_valid_loss: 0.0004009859721232063, epoch_train_loss: 0.004700187703533021, epoch: 50
+step_train_loss: 0.00799056701362133 train_step: 24000, learning_rate: 4e-05
+test loss: %f 0.0002361815095698474
+epoch_valid_loss: 0.0002361815095698474, epoch_train_loss: 0.004205590228064701, epoch: 51
+test loss: %f 8.59345012906728e-05
+epoch_valid_loss: 8.59345012906728e-05, epoch_train_loss: 0.004454090944619854, epoch: 52
+Saving at epoch 52: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.001880731200799346 train_step: 24500, learning_rate: 4e-05
+test loss: %f 5.025053876965584e-05
+epoch_valid_loss: 5.025053876965584e-05, epoch_train_loss: 0.0046382000423721165, epoch: 53
+Saving at epoch 53: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.0024832412600517273 train_step: 25000, learning_rate: 4e-05
+test loss: %f 0.0001781684914708164
+epoch_valid_loss: 0.0001781684914708164, epoch_train_loss: 0.0042044662015673, epoch: 54
+step_train_loss: 0.0019923520740121603 train_step: 25500, learning_rate: 4e-05
+test loss: %f 0.000299081262350022
+epoch_valid_loss: 0.000299081262350022, epoch_train_loss: 0.004753685034275146, epoch: 55
+step_train_loss: 0.0034244314301759005 train_step: 26000, learning_rate: 4e-05
+test loss: %f 8.84335037263331e-05
+epoch_valid_loss: 8.84335037263331e-05, epoch_train_loss: 0.004184205856692291, epoch: 56
+step_train_loss: 0.0003142343193758279 train_step: 26500, learning_rate: 4e-05
+test loss: %f 3.795110726643097e-05
+epoch_valid_loss: 3.795110726643097e-05, epoch_train_loss: 0.004017345174430769, epoch: 57
+Saving at epoch 57: ./cond_gpt/weights/train-embd_simplesplit_2layer_2head_256embd_32bs.pt
+step_train_loss: 0.001733876415528357 train_step: 27000, learning_rate: 4e-05
+test loss: %f 0.00015127804412053215
+epoch_valid_loss: 0.00015127804412053215, epoch_train_loss: 0.0041007545284866085, epoch: 58
+step_train_loss: 0.007978108711540699 train_step: 27500, learning_rate: 4e-05
+test loss: %f 0.0001785051250528409
+epoch_valid_loss: 0.0001785051250528409, epoch_train_loss: 0.003983854613237967, epoch: 59
+step_train_loss: 0.0003736401558853686 train_step: 28000, learning_rate: 4e-05
+test loss: %f 0.0015586002340620875
+epoch_valid_loss: 0.0015586002340620875, epoch_train_loss: 0.0038817714678688123, epoch: 60

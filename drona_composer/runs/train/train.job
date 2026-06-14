@@ -1,0 +1,32 @@
+#!/bin/bash
+#SBATCH --job-name=train
+#SBATCH --time=4:0:00 --mem=16G
+#SBATCH --ntasks=1 --nodes=1 --cpus-per-task=1
+#SBATCH --output=jump-out-2-2-256.%j --error=jump-error-2-2-256.%j
+#SBATCH --partition=gpu --gres=gpu:a10:1
+#SBATCH   --account=142679144606
+
+module purge
+module load GCC/10.3.0 OpenMPI/4.1.1 
+module load PyTorch/1.12.1-CUDA-11.3.1
+
+export HF_DATASETS_CACHE=/scratch/user/em_ily/hf_cache
+export HF_MODULES_CACHE=/scratch/user/em_ily/hf_cache
+
+cd /scratch/user/em_ily/421-HW5/code
+
+export PYTHONUSERBASE=/scratch/user/em_ily/python_packages
+export PATH=$PYTHONUSERBASE/bin:$PATH
+export PYTHONPATH=$PYTHONUSERBASE/lib/python3.9/site-packages:$PYTHONPATH
+
+
+# ADD YOUR COMMANDS BELOW
+
+python3 main.py --task train \
+--run_name best \
+--data_split addprim_jump \
+ --n_layer 2 \
+  --n_head 2 \
+  --n_embd 256 \
+  --batch_size 32 
+
